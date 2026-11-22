@@ -9,6 +9,10 @@
     }
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /*Music*/
 
 .ControllingAudio {
@@ -43,7 +47,7 @@
 
 .SekiroHeader {
 
-    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('SekiroImages/SekiroHeader.jpg');
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url('SekiroImages/SekiroHeader.jpg');
     background-size: cover;
     background-position: center 20%;
     background-repeat: no-repeat;
@@ -423,7 +427,7 @@ body.PalaceMode .Shura button {
 .ToolsPresentation {
     text-align: center;
     background: linear-gradient(135deg, #f4e8c1 0%, #e8d5a6 40%, #c9b07c 100%);
-    border: 4px solid #5c3a21;
+    border: 4px solid #d4af37;
     border-radius: 5px;
     max-width: 900px;
     margin: 100px auto 0 auto;
@@ -497,6 +501,114 @@ body {
     opacity: 1;
     cursor: pointer;
     border: solid 3px cyan;
+}
+
+/*Combat Arts*/
+
+.CombatArts {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #f4e8c1 0%, #e8d5a6 40%, #c9b07c 100%);
+    border: 4px solid #5c3a21;
+    border-top: 8px solid #8b0000;
+    max-width: 900px;
+    margin: 100px auto 0 auto;
+    box-shadow: inset 0 0 20px rgba(92, 58, 33, 0.7);
+
+}
+
+.CombatArts span {
+
+    font-weight: bold;
+    color: #8b0000;
+    margin-right: 5px;
+    
+}
+
+.CombatArts h1{
+
+    font-family: "Cinzel";
+    color: #3b2612;
+    font-size: 2rem;
+    padding: 20px;
+
+}
+
+.CombatArts p {
+
+    font-family: "Cormorant Garamond";
+    color: #3b2612;
+    font-size: 1.5rem;
+    padding: 20px;
+
+}
+
+.CombatArts img {
+
+    border: none;
+    margin-bottom: 20px;
+
+}
+
+
+.Ninjutsus {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #e8d5a6 0%, #d4b878 50%, #bca475 100%);
+    max-width: 1000px;
+    border: 4px solid #2c3e50;
+    margin: 100px auto 0 auto;
+    box-shadow: 0 0 20px rgba(92, 58, 33, 0.7);
+
+}
+
+.Ninjutsus h1 {
+
+    font-family: "Cinzel";
+    color: #3b2612;
+    font-size: 2rem;
+    padding: 20px;
+
+}
+
+.Ninjutsus h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    margin-top: 10px;
+    color: #3b2612;
+    border-bottom: 3px double #8b0000;
+    padding-bottom: 10px;
+}
+
+.Ninjutsus p {
+
+    font-family: "Cormorant Garamond";
+    font-size: 1.5rem;
+    color: #3b2612;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.Ninjutsus img {
+
+    border: none;
+    box-shadow: none;
+    margin-bottom: 20px;
+
+}
+
+.Ninjutsus span {
+
+    font-weight: bold;
+    color: #8b0000;
+    margin-right: 10px;
+
 }
 
 /*Sugars*/
@@ -636,6 +748,29 @@ body {
 
     transform: scale(0.95);
 
+}
+
+#GenichiroCard {
+
+    transform: 0.3s ease;
+
+}
+
+#GenichiroCard:active {
+
+    transform: scale(0.95);
+
+}
+
+#MonkeyCard {
+
+    transform: 0.3s ease;
+
+}
+
+#MonkeyCard:active {
+
+    transform: scale(0.95);
 }
 
 .CardBoss {
@@ -827,7 +962,7 @@ body {
 
 }
 
-.BossPresentation img:not(#GyoubuConcept):not(#Yari):not(#BossFight):not(.ItemContainer img) {
+.BossPresentation img:not(#GyoubuConcept):not(#Yari):not(#BossFight):not(.ItemContainer img):not(#GenichiroConcept):not(#GenichiroRejuvenating) {
 
     margin: 0;
     max-width: 50%;
@@ -1075,6 +1210,351 @@ Lady Butterfly
     color: #8b0000;
 
 }
+
+.GenichiroHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.9)), url(Bosses/GenichiroHeader.png);
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    animation: FadeIn 3s ease-out;
+
+}
+
+.GenichiroHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow:
+    2px 2px 0px #000,
+    0 0 10px #4da6ff,
+    0 0 120px #0066cc;
+
+}
+
+.GenichiroHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    font-style: italic;
+
+}
+
+#GenichiroBody {
+
+    background: linear-gradient(135deg, #0a1a2a 0%, #1e3a5f 50%, #0d0d14 100%);
+    background-attachment: fixed;
+
+}
+
+#GenichiroLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-style: italic;
+    padding: 30px 50px;
+    text-align: center;
+    color: #e0f7fa;
+
+    background: rgba(10, 20, 40, 0.9);
+    border-top: solid 3px #4da6ff;
+    border-bottom: solid 3px #4da6ff;
+    box-shadow: 0 0 20px rgba(77, 166, 255, 0.3);
+}
+
+#GenichiroConceptArt {
+
+    border: 1px solid #4da6ff !important;
+    box-shadow:
+        0 0 10px #4da6ff,
+        0 0 20px #4da6ff,
+        0 0 40px #0066cc !important;
+    max-width: 50% !important;
+
+}
+
+#WayofTomoe {
+
+    border: 1px double #4da6ff !important;
+    box-shadow: 
+        0 0 10px #4da6ff,
+        0 0 20px #4da6ff,
+        0 0 40px #0066cc !important;
+    max-width: 50% !important;
+    border-radius: 12px !important;
+}
+
+
+#GenichiroLineTwo {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-style: italic;
+    padding: 30px 20px;
+    text-align: center;
+    color: #e0f7fa;
+
+    background: rgba(10, 20, 40, 0.9);
+    border-top: solid 3px #4da6ff;
+    border-bottom: solid 3px #4da6ff;
+    box-shadow: 0 0 20px rgba(77, 166, 255, 0.3);
+
+}
+
+.GauntletSelector {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 700px;
+    margin: 50px auto;
+    text-align: center;
+
+}
+
+.GauntletSelector h2 {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    text-shadow:
+    2px 2px 0px #000,
+    0px 0px 10px #8b0000,
+    0px 0px 20px #8b0000;
+    border-bottom: solid 4px #8b0000;
+
+}
+
+.GauntletSelector P {
+
+    font-family: "Cormorant Garamond";
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #E3D8C9;
+    margin-top: 10px;
+
+}
+
+.GauntletSelector label {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    font-weight: bold;
+    color: #E3D8C9;
+    letter-spacing: 2px;
+    border-bottom: solid 2px #8b0000;
+    margin-top: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.GauntletInfo {
+
+    margin: 20px auto;
+    max-width: 800px;
+    min-height: 50px;
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.8rem;
+    color: #d4af37;
+    letter-spacing: 2px;
+}
+
+/*
+Folding Monkeys
+*/
+
+#MonkeysBody {
+
+    background-color: #16131c;
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(74, 49, 92, 0.42), transparent 45%),
+        radial-gradient(circle at 55% 55%, rgba(34, 56, 46, 0.35), transparent 50%),
+        radial-gradient(circle at 85% 80%, rgba(110, 66, 34, 0.32),  transparent 48%);
+    background-attachment: fixed;
+}
+
+.MonkeysHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)), url(Bosses/FoldingScreenMonkeysHeader.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 60%;
+    height: 50vh;
+
+}
+
+.MonkeysHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow: 
+    0 0 10px #9b59b6,
+    0 0 20px #2e5571,
+    0 0 30px #e67e22,
+    2px 2px 0px #000;
+
+}
+
+.MonkeysHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    font-style: italic;
+
+}
+
+#MonkeysLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-style: italic;
+    padding: 30px 50px;
+    text-align: center;
+    color: #e0f7fa;
+
+    background: linear-gradient(135deg, #3d281b 0%, #593a24 50%, #362218 100%);
+
+    border-top: 2px solid purple;
+    border-bottom: 2px solid purple;
+
+}
+
+.MonkeysContainer {
+
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    max-width: 1030px;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+#PurpleMonkey {
+
+    border: solid 2px purple !important;
+    box-shadow: none !important;
+
+}
+
+#GreenMonkey {
+
+    border: solid 2px darkgreen !important;
+    box-shadow: none !important;
+
+}
+
+#OrangeMonkey {
+
+    border: solid 2px orange !important;
+    box-shadow: none !important;
+
+}
+
+#WhiteMonkey {
+
+    border: solid 2px white !important;
+    box-shadow: none !important;
+
+}
+
+.MonkeyCard {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.MonkeyCard a {
+
+    font-family: "Cinzel";
+    font-weight: bold;
+    font-size: 1.5rem;
+    background-color: #d4af37;
+    border: solid 3px black;
+    padding: 20px;
+    width: 50%;
+    text-align: center;
+
+}
+
+/*
+Guardian Ape page
+*/
+
+.GuardianApeHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url(Bosses/GuardianApeHeader.jpg) center 40% / cover no-repeat;
+    height: 50vh;
+
+}
+
+#GuardianApeBody {
+
+    background: linear-gradient(135deg, #0a0f0a 0%, #1a241a 50%, #080808 100%);
+    background-attachment: fixed;
+
+}
+
+.GuardianApeHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    letter-spacing: 10px;
+    color: #E3D8C9;
+    text-shadow:
+        3px 3px 0px #3a1c1e,
+        5px 8px 10px #8b0000,
+        0px 15px 25px #4a2c1a;
+
+}
+
+.GuardianApeHeader h2 {
+
+    font-family: "Cinzel";
+    color: #E3D8C9;
+    font-size: 1rem;
+    font-style: italic;
+    letter-spacing: 5px;
+    margin-top: 20px;
+
+}
+
 
 
 

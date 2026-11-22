@@ -81,5 +81,19 @@ function LadybVoiceline() {
     
 }
 
+// Genichiro Ashina Voice
+
+function GenichiroVoiceline() {
+
+    let voiceline = new Audio("Songs/GenichiroLine.mp3");
+    voiceline.volume = 1.0;
+    voiceline.play()
+    
+}
+
+
+
+    
+
 
 
