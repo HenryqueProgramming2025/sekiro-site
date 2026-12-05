@@ -21,6 +21,44 @@
 
 <body>
 
+    <!--Navigation Bar-->
+
+    <nav class="navBar">
+
+        <div class="navMenu">
+
+            <button class="navHamburger" onclick="toggleMenu()">☰</button>
+
+            <div id="navLinks" class="navLinks">
+
+                <a href="index.html">Home</a>
+                <a href="#swords">Swords</a>
+                <a href="#prostheticTools">Prosthetic Tools</a>
+                <a href="#combatArts">Combat Arts</a>
+                <a href="#ninjutsus">Ninjutsus</a>
+                <a href="#sugars">Sugars</a>
+                <a href="#bosses">Bosses</a>
+                <a href="#gauntletStrength">Gauntlets of Strength</a>
+                <a href="#" onclick="hiddenSecret()">Secret ❗️</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!--Secret Scroll-->
+
+    <div id="secretScroll" class="secretScroll">
+        
+        <h1>The Fountainhead Palace</h1>
+        <p>Those who seek the ethereal realm must prove their worth first. Deserving an otherwordly realm was never supposed to be an easy task. It is mandatory to find the idol below, hidden within this page.</p>
+        <p>Bear in mind that the idol below is not just hidden, but also with an opacity of zero. Its color will only be fully restored when you click on it once and, to reach the Palace, it is necessary to click it five times.</p>
+        <p>Some say it can be found at the end of the page. Is that just a guess or is it actually true? That is all i can say about the enigma. Now, the decision is yours.</p>
+        <img src="SekiroImages/SculptorIdol.png">
+
+    </div>
+
     <!--Header-->
 
     <div class="SekiroHeader">
@@ -53,7 +91,7 @@
 
     <!--Weapons-->
 
-    <div class="SekiroPresentation">
+    <div class="SekiroPresentation" id="swords">
 
         <h2>Swords</h2>
         <p>When you hear the word "Shinobi", you automatically think about sword. Here, is no different. Kusabimaru is your trusty companion, given by Kuro, the divine heir, the first time you see him. You can attack, deflect, use special attacks and combine its combos with your <span>Prosthetic Tools</span>, which is a topic we will address later in this page.</p>
@@ -79,7 +117,7 @@
 
     <!--Tools-->
 
-    <div class="SekiroTools">
+    <div class="SekiroTools" id="prostheticTools">
 
         <h2>Prosthetic Tools</h2>
         <p>There are a total of ten Prosthetic Tools Wolf can use, and each of them has its own upgraded versions. Some of them you can find across the map, others you can buy with some merchants. It is important to acknowledge that there is a chronological and more common order to find those tools, but it is easy to miss some.</p>
@@ -245,7 +283,7 @@
 
     <!--Combat Arts-->
 
-    <div class="SekiroPresentation">
+    <div class="SekiroPresentation" id="combatArts">
 
         <h2>Combat Arts</h2>
 
@@ -307,7 +345,7 @@
 
     <!--Ninjutsus-->
 
-    <div class="SekiroPresentation">
+    <div class="SekiroPresentation" id="ninjutsus">
 
         <h2>Ninjutsus</h2>
 
@@ -353,7 +391,7 @@
 
     <!--Sugars-->
 
-    <div class="SekiroPresentation">
+    <div class="SekiroPresentation" id="sugars">
 
         <h2>Temporary buffs</h2>
 
@@ -424,7 +462,7 @@
 
     <!--Bosses-->
 
-    <div class="SekiroPresentation">
+    <div class="SekiroPresentation" id="bosses">
 
         <h2>Bosses</h2>
         <p>Now, here comes the part that separates the men from the boys. Sekiro features fifteen main bosses, but you cannot fight all of them in a single playthrough. For example, if you choose to help Owl and abandon Kuro mid-game, you are going to fight Emma (The Gentle Blade) and Isshin Ashina.</p>
@@ -467,7 +505,7 @@
 
             <div class="CardBoss">
 
-                <img src="Bosses/GuardianApe.webp">
+                <img src="Bosses/GuardianApe.webp" id="guardianApeCard" onclick="apeRoar()">
                 <a href="BossesLore/5. GuardianApe.html" target="_blank" title="Leads you to Ape's page." class="BossButton">Guardian Ape</a>
 
             </div>
@@ -475,7 +513,7 @@
             <div class="CardBoss">
 
                 <img src="Bosses/HeadlessApe.avif">
-                <a href="" target="_blank" title="Leads you to Headless Ape's page." class="BossButton">Headless Ape</a>
+                <a href="BossesLore/6. HeadlessApe.html" target="_blank" title="Leads you to Headless Ape's page." class="BossButton">Headless Ape</a>
 
             </div>
 
@@ -484,21 +522,21 @@
             <div class="CardBoss">
 
                 <img src="Bosses/CorruptedMonk.webp">
-                <a href="" target="_blank" title="Leads you to Corrupted Monk's page." class="BossButton">Corrupted Monk</a>
+                <a href="BossesLore/7. CorruptedMonk.html" target="_blank" title="Leads you to Corrupted Monk's page." class="BossButton">Corrupted Monk</a>
 
             </div>
 
             <div class="CardBoss">
 
                 <img src="Bosses/GreatShinobiOwl.avif">
-                <a href="" target="_blank" title="Leads you to Owl's page." class="BossButton">Great Shinobi Owl</a>
+                <a href="BossesLore/8. Owl.html" target="_blank" title="Leads you to Owl's page." class="BossButton">Great Shinobi Owl</a>
 
             </div>
 
             <div class="CardBoss">
 
-                <img src="Bosses/TrueMonk.webp">
-                <a href="" target="_blank" title="Leads you to True Corrupted Monk's page." class="BossButton">True Corrupted Monk</a>
+                <img src="Bosses/TrueMonk.webp" id="trueMonkCard" onclick="monkScream()">
+                <a href="BossesLore/9. TrueCorruptedMonk.html" target="_blank" title="Leads you to True Corrupted Monk's page." class="BossButton">True Corrupted Monk</a>
 
             </div>
 
@@ -507,7 +545,7 @@
             <div class="CardBoss">
 
                 <img src="Bosses/DivineDragon.avif">
-                <a href="" target="_blank" title="Leads you to Divine Dragon's page." class="BossButton">Divine Dragon</a>
+                <a href="BossesLore/10. DivineDragon.html" target="_blank" title="Leads you to Divine Dragon's page." class="BossButton">Divine Dragon</a>
 
             </div>
 
@@ -560,11 +598,11 @@
 
     <!--Gauntlets of Strength-->
 
-    <div class="GauntletSelector">
+    <div class="GauntletSelector" id="gauntletStrength">
 
         <h2>Gauntlets of Strenght</h2>
 
-        <p>After beating the game, the player is free to play the gauntlets of strenght. It is a boss rush, where the player's skill is tested with a series of consecutive boss fights. </p>
+        <p>After beating the game, the player is free to play the gauntlets of strenght. It is a boss rush, where the player's skill is tested with a series of consecutive boss fights.</p>
         <p>It is not a vain experience, as the player will be rewarded after completing each one of the challenges. Select a checkbox of one of the challenges to see its bosses and rewards after completing.</p>
 
         <label>
@@ -588,10 +626,10 @@
 
         </label>
 
-    </div>
-
-    <div id="gauntletInfo" class="GauntletInfo"></div>
-    
+        <div id="gauntletInfo" class="GauntletInfo"></div>
+        <div id="gauntletInner" class="gauntletInner"></div>
+        <div id="gauntletRewards" class="GauntletInfo"></div>
+        <div id="gauntletOutfit" class="gauntletInner"></div>
 
     </div>
 
@@ -624,7 +662,7 @@
     <div class="footerpage">
         
         <p>@ 2026 - Carlos Henryque / Sekiro: Shadows die Twice</p>
-        <p>mailto:henryquecarlos2020@gmail.com</p>
+        <p>mailto:henryquecarlos2020@gmail.com 💌</p>
         <p>Made with my ❤️ and no hesitation!</p>
     
     </div>

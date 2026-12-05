@@ -43,6 +43,143 @@ html {
     width: 100%;
 }
 
+/*
+Navigation Bar
+*/
+
+.navBar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(10, 10, 10, 0.95);
+    padding: 10px 20px;
+    border-bottom: solid 2px #8b0000;
+    display: flex;
+    align-items: center;
+
+}
+
+.navHamburger {
+
+    font-size: 2rem;
+    color: #E3D8C9;
+    background: none;
+    border: none;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+
+}
+
+.navHamburger:hover {
+
+    transform: scale(1.5);
+    color: #8b0000;
+
+}
+
+.navLinks {
+
+    display: none;
+    flex-direction: column;
+    background: rgba(26, 25, 25, 0.98);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    border-bottom: solid 2px #8b0000;
+    padding: 10px;
+    min-width: 200px;
+    z-index: 10000;
+}
+
+.navLinks a {
+
+    font-family: "Cinzel";
+    color: #E3D8C9;
+    font-size: 1.2rem;
+    text-decoration: none;
+    padding: 10px;
+    border-bottom: solid 2px #5c3a21;
+    transition: all 0.2s ease;
+
+}
+
+.navLinks a:hover {
+
+    color: #d4af37;
+    background: rgba(139, 0, 0, 0.3);
+    padding-left: 50px;
+
+}
+
+.navLinks a:last-child {
+
+    border-bottom: none;
+}
+
+.navLinks.Show {
+
+    display: flex;
+}
+
+/*
+Secret Scroll
+*/
+
+.secretScroll {
+
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, #fdfbf7 0%, #f4e8c1 60%, #d4b878 100%);
+    border: 4px solid #8b6b3d;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow:
+        inset 0 0 40px rgba(139, 107, 61, 0.5),
+        0 10px 40px rgba(0, 0, 0, 0.9);
+    z-index: 10000;
+
+}
+
+.secretScroll h1 {
+
+    font-family: "Cinzel";
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    
+}
+
+.secretScroll p {
+
+    font-family: "Cormorant Garamond";
+    font-size: 1.2rem;
+    margin-top: 50px;
+
+}
+
+.secretScroll img {
+
+    height: 20vh;
+    border-radius: 100px;
+    border: solid 3px cyan;
+    margin-top: 30px;
+
+}
+
+.secretScroll.Show {
+
+    display: block;
+    
+}
+
+
+
 /* Header */ 
 
 .SekiroHeader {
@@ -57,6 +194,7 @@ html {
     align-items: center;
     justify-content: center;
     animation: FadeIn 3s ease-out;
+    margin-top: 60px;
 
 }
 
@@ -962,7 +1100,7 @@ body {
 
 }
 
-.BossPresentation img:not(#GyoubuConcept):not(#Yari):not(#BossFight):not(.ItemContainer img):not(#GenichiroConcept):not(#GenichiroRejuvenating) {
+.BossPresentation img:not(#GyoubuConcept):not(#Yari):not(#BossFight):not(.ItemContainer img):not(#GenichiroConcept):not(#GenichiroRejuvenating){
 
     margin: 0;
     max-width: 50%;
@@ -1314,12 +1452,17 @@ Lady Butterfly
 
 .GauntletSelector {
 
+    background: linear-gradient(135deg, #2c0e0e 0%, #1a2c20 50%, #0a0a0a 100%);
+    border: solid 4px #8b0000;
+    border-radius: 5px;
+    border-top: solid 8px #4a0e0e;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 15px;
-    width: 700px;
-    margin: 50px auto;
+    width: 1000px;
+    margin: 100px auto 0 auto;
+    padding: 30px;
     text-align: center;
 
 }
@@ -1338,7 +1481,7 @@ Lady Butterfly
 
 }
 
-.GauntletSelector P {
+.GauntletSelector p {
 
     font-family: "Cormorant Garamond";
     font-size: 1.5rem;
@@ -1366,15 +1509,35 @@ Lady Butterfly
 
 .GauntletInfo {
 
-    margin: 20px auto;
-    max-width: 800px;
+    margin: 50px auto;
+    max-width: 900px;
     min-height: 50px;
     text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 1.8rem;
+    font-size: 2.5rem;
     color: #d4af37;
     letter-spacing: 2px;
 }
+
+.gauntletInner {
+
+    width: 900px;
+    text-align: center;
+    object-fit: cover;
+    margin: 50px;
+
+}
+
+.gauntletInner img {
+
+    max-width: 100%;
+    height: 50vh;
+    border: solid 3px #d4af37;
+    border-radius: 8px;
+    animation: FadeIn 3s ease-out;
+
+}
+
 
 /*
 Folding Monkeys
@@ -1401,6 +1564,7 @@ Folding Monkeys
     background-repeat: no-repeat;
     background-position: center 60%;
     height: 50vh;
+    animation: FadeIn 3s ease-out;
 
 }
 
@@ -1521,6 +1685,7 @@ Guardian Ape page
     justify-content: center;
     background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url(Bosses/GuardianApeHeader.jpg) center 40% / cover no-repeat;
     height: 50vh;
+    animation: FadeIn 3s ease-out;
 
 }
 
@@ -1555,6 +1720,497 @@ Guardian Ape page
 
 }
 
+#ApeLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    font-weight: bold;
+    font-style: italic;
+    color: #000;
+    text-align: center;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #D8DEE9 0%, #6E7F80 48%, #1E2D2F 100%);
+    padding: 20px;
+
+    border-top: solid 3px #8A1C1C;
+    border-bottom: solid 3px #8A1C1C;
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.85),
+        0 0 18px rgba(217, 107, 39, 0.45),
+        inset 0 0 14px rgba(155, 159, 67, 0.20);
+
+}
+
+#ApeDecapitated {
+
+    max-width: 40% !important;
+    border: solid 3px #d4af37 !important;
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.45) !important;
+    transition: transform 0.3s ease-in-out;
+
+}
+
+#ApeDecapitated:active {
+
+    transform: scale(1.2);
+
+}
+
+body.ApeSecondPhase {
+
+    background:
+
+        radial-gradient(ellipse at 50% 0%, rgba(139, 0, 0, 0.28), transparent 60%),
+        linear-gradient(135deg, #090708 0%, #1f0c0e 50%, #060606 100%) !important;
+    background-attachment: fixed !important;
+
+}
+
+body.ApeSecondPhase .GuardianApeHeader {
+
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(Bosses/HeadlessApeHeader.jpeg) center 40% / cover no-repeat;
+}
+
+body.ApeSecondPhase #TrollLine {
+
+    font-family: "Nosifer";
+    color: #8b0000;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    line-height: 5;
+}
+
+#guardianApeCard {
+
+    transition: 0.3s ease;
+
+}
+
+#guardianApeCard:active {
+
+    transform: scale(0.95);
+    
+}
+/*
+Headless Ape
+*/
+
+#HeadlessBody {
+
+    background: linear-gradient(
+        180deg,
+        #0a0f0d 0%,
+        #121a15 20%,
+        #1a1520 50%,
+        #151015 80%,
+        #050505 100%
+    );
+    background-attachment: fixed;
+}
+
+.HeadlessHeader {
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url(Bosses/HeadlessApeSecondFight.webp) center 30% / cover no-repeat;
+    height: 50vh;
+    animation: FadeIn 3s ease-out;
+
+}
+
+.HeadlessHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow:
+        0 0 10px #5c0047,
+        0 0 20px #3d0033,
+        0 0 40px #1a001a,
+        0 0 80px #5c0047,
+        2px 2px 4px rgba(0, 0, 0, 0.9);
+
+}
+
+.HeadlessHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    font-style: italic;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    margin-top: 20px;
+
+}
+
+#HeadlessLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    font-style: italic;
+    letter-spacing: 2px;
+    text-align: center;
+    background: linear-gradient(
+        90deg,
+        rgba(43, 74, 43, 0.15) 0%,
+        rgba(18, 38, 28, 0.25) 50%,
+        rgba(43, 74, 43, 0.15) 100%
+    );
+    box-shadow:
+        0 0 18px rgba(43, 74, 43, 0.35),
+        inset 0 0 25px rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-top: 2px solid #2b4a2b;
+    border-bottom: 2px solid #2b4a2b;
+
+}
+
+/*
+Corrupted Monk
+*/
+
+#MonkBody {
+
+    background: linear-gradient(
+        180deg,
+        #121418 0%,
+        #1e1a28 30%,
+        #2a2035 55%,
+        #2c2a24 80%,
+        #0f0e0c 100%
+    );
+    background-attachment: fixed;
+}
+
+.MonkHeader {
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url(Bosses/CorruptedMonkHeaderTwo.jpg) center 10% / cover no-repeat;
+    animation: FadeIn 3s ease-out;
+
+}
+
+.MonkHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.4),
+        0 0 25px rgba(212, 175, 55, 0.2),
+        0 0 50px rgba(255, 255, 255, 0.1),
+        2px 2px 4px rgba(0, 0, 0, 0.8)
+
+}
+
+.MonkHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    font-style: italic;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+
+}
+
+#MonkLine {
+
+    font-family: "Cinzel", serif;
+    font-style: italic;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(
+        90deg,
+        rgba(197, 160, 89, 0.1) 0%,
+        rgba(255, 255, 255, 0.03) 50%,
+        rgba(197, 160, 89, 0.1) 100%
+    );
+    border-left: 2px solid #c5a059;
+    border-right: 2px solid #c5a059;
+    box-shadow:
+        0 0 20px rgba(197, 160, 89, 0.25),
+        inset 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+/*
+Great Shinobi Owl
+*/
+
+#owlBody {
+
+    background: linear-gradient(
+        180deg,
+        #1a0a0a 0%,
+        #2d1810 25%,
+        #1f1a1a 50%,
+        #0f0a08 75%,
+        #050505 100%
+    );
+    background-attachment: fixed;
+}
+
+.owlHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3)), url(Bosses/OwlHeader.jpeg) center 10% / cover no-repeat;
+    animation: FadeIn 2s ease-out;
+
+}
+
+.owlHeader h1 {
+    
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow:
+        0 0 10px rgba(180, 60, 30, 0.6),
+        0 0 25px rgba(120, 30, 20, 0.4),
+        0 0 50px rgba(60, 20, 10, 0.3),
+        2px 2px 4px rgba(0, 0, 0, 0.9);
+
+}
+
+.owlHeader h2 {
+
+    font-family: "Cinzel";
+    font-style: italic;
+    color: #E3D8C9;
+    font-size: 1rem;
+    letter-spacing: 5px;
+    margin-top: 20px;
+
+}
+
+#owlLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    padding: 20px;
+    font-style: italic;
+    letter-spacing: 2px;
+
+    border-left: 2px solid #8b3a1f;
+    border-right: 2px solid #8b3a1f;
+
+    background: linear-gradient(
+        90deg,
+        rgba(139, 58, 31, 0.15) 0%,
+        rgba(31, 26, 26, 0.25) 50%,
+        rgba(139, 58, 31, 0.15) 100%
+    );
+
+    text-shadow:
+        0 0 8px rgba(180, 60, 30, 0.4),
+        1px 1px 3px rgba(0, 0, 0, 0.7);
+
+    box-shadow:
+        0 0 20px rgba(139, 58, 31, 0.35),
+        inset 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+/*
+True Corrupted Monk
+*/
+
+#trueMonkBody {
+
+    background: linear-gradient(
+        180deg,
+        #0a1628 0%,
+        #1a2a4a 25%,
+        #3a2a4a 45%,
+        #d4a5c5 65%,
+        #d4af37 85%,
+        #f0e6d2 100%
+    );
+    background-attachment: fixed;
+}
+
+.trueMonkHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9)), url(Bosses/TrueCorruptedMonkHeader.jpg) center 20% / cover no-repeat;
+    animation: FadeIn 3s ease-out;
+    
+}
+
+.trueMonkHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.6),
+        0 0 25px rgba(212, 175, 55, 0.4),
+        0 0 50px rgba(255, 255, 255, 0.5),
+        0 0 80px rgba(135, 206, 235, 0.3),
+        2px 2px 4px rgba(0, 0, 0, 0.3);
+
+}
+
+.trueMonkHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    font-style: italic;
+
+}
+
+#trueMonkLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    font-style: italic;
+    letter-spacing: 2px;
+    padding: 20px 50px;
+    text-align: center;
+
+    border-left: 2px solid #d4af37;
+    border-right: 2px solid #d4af37;
+
+    background: linear-gradient(
+        90deg,
+        rgba(10, 22, 40, 0.25) 0%,
+        rgba(229, 181, 213, 0.3) 50%,
+        rgba(10, 22, 40, 0.25) 100%
+    );
+
+    box-shadow:
+        0 0 35px rgba(229, 181, 213, 0.6),
+        0 0 60px rgba(212, 175, 55, 0.3),
+        inset 0 0 40px rgba(10, 22, 40, 0.3);
+
+}
+
+#trueMonkCard {
+
+    transition: 0.3s ease;
+
+}
+
+#trueMonkCard:active {
+
+    transform: scale(0.95);
+    
+}
+
+/*
+Divine Dragon
+*/
+
+#dragonBody {
+
+    background: linear-gradient(
+        180deg,
+        #0a1e3c 0%,
+        #1a3a6c 25%,
+        #87ceeb 50%,
+        #f5f0e8 70%,
+        #e5b5d5 85%,
+        #f0e6d2 100%
+    );
+    background-attachment: fixed;
+}
+
+#dragonBody .BossPresentation p {
+
+    color: #B8860B;
+    font-weight: bold;
+
+}
+
+#dragonBody .BossPresentation h2 {
+
+    color: #0a1e3c;
+}
+
+.dragonHeader {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)), url(Bosses/DivineDragonHeader.jpg) center 10% / cover no-repeat;
+    animation: FadeIn 3s ease-out;
+
+}
+
+.dragonHeader h1 {
+
+    font-family: "Cinzel";
+    font-size: 3rem;
+    color: #E3D8C9;
+    letter-spacing: 10px;
+    text-shadow: 
+        0 0 10px rgba(135, 206, 235, 0.7),
+        0 0 25px rgba(255, 255, 255, 0.6),
+        0 0 50px rgba(229, 181, 213, 0.5),
+        0 0 80px rgba(212, 175, 55, 0.3),
+        2px 2px 4px rgba(0, 0, 0, 0.3);
+
+}
+
+.dragonHeader h2 {
+
+    font-family: "Cinzel";
+    font-size: 1rem;
+    color: #E3D8C9;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    font-style: italic;
+
+}
+
+#dragonLine {
+
+    font-family: "Cinzel";
+    font-size: 2rem;
+    color: #E3D8C9 !important;
+    letter-spacing: 2px;
+    font-style: italic;
+    padding: 20px 50px;
+    text-align: center;
+
+    border-left: 5px solid #B8860B;
+    border-right: 5px solid #B8860B;
+
+    background: linear-gradient(
+        90deg,
+        rgba(10, 30, 60, 0.35) 0%,
+        rgba(26, 58, 108, 0.4) 50%,
+        rgba(10, 30, 60, 0.35) 100%
+    );
+
+    box-shadow:
+        0 0 40px rgba(218, 165, 32, 0.7),
+        0 0 70px rgba(255, 215, 0, 0.4),
+        inset 0 0 50px rgba(10, 30, 60, 0.4);
+
+}
 
 
 
